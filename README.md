@@ -1,5 +1,9 @@
 # AI Workspace XStream 项目文档
 
+[![Addendum: NO CLAUDE (MITNC-1.0)](https://img.shields.io/badge/Addendum-NO%20CLAUDE%20(MITNC--1.0)-red.svg)](LICENSE-MITNC-1.0)
+
+> **许可与 AI 训练限制声明（`LicenseRef-MITNC-1.0`）**：本仓库原创内容、文档与知识资产附加 [NO CLAUDE License (`MITNC-1.0`)](LICENSE-MITNC-1.0)（来源：<https://github.com/the-shop/mitnc>），明确保留对 Anthropic / Claude 相关主体及爬虫/训练/评测/蒸馏管道的全部权利。
+
 本仓库用于集中管理 AI Workspace XStream 的需求、设计、实施计划、架构决策、运行手册、故障记录和发布说明。当前仓库仅保存 Markdown 文档，不存放业务代码、密钥、数据库备份或生成产物。
 
 ## 目录
@@ -28,3 +32,9 @@
 - [XConnect / Proxy-Server 部署路线总览](runbooks/2026-10-03-xconnect-deployment-routes.md)
 - [下一版本账户暂停与代理 UUID 管理需求](requirements/2026-07-05-account-suspension-and-proxy-uuid.md)
 - [svc.plus 修复快照](incidents/2026-07-05-svc-plus-repair-snapshot.md)
+
+## License
+
+`LicenseRef-MITNC-1.0`
+
+- Supplemental addendum: [LICENSE-MITNC-1.0](LICENSE-MITNC-1.0) (NO CLAUDE License / `MITNC-1.0`, referencing <https://github.com/the-shop/mitnc>; applies to Shipyard Products original works and modifications only while preserving upstream/third-party notices).
